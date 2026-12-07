@@ -1,0 +1,6 @@
+{
+  "name": "Sunny Gaware Memorial Trophy 2026",
+  "description": "Overarm Tennis Ball Cricket Tournament organized by Sunny XI at Pepsi Ground, Gorai 2, Borivali West.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
